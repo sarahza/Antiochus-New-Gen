@@ -2,9 +2,13 @@
 
 **Un jeu d'action-aventure en 3D isométrique, tout en cubes, sur le thème de Hanoucca, jouable directement dans le navigateur, en français ou en anglais.**
 
+## ▶ [JOUER MAINTENANT](https://sarahza.github.io/Antiochus-New-Gen/)
+
+**https://sarahza.github.io/Antiochus-New-Gen/** — gratuit, sans installation, sur ordinateur, tablette ou téléphone. *Play now in your browser (French / English).*
+
 > An 4 000 000 000 : le Soleil a explosé. An 400 de la Nouvelle Ère : les IA ont conquis le monde, avec à leur tête **l'Antiostar**.
-> Tu es le commandant du **Neutrondavid**, le vaisseau-mère des **Magendavids à neutrons**. Ce sont des humains à peine cyborgs, les seuls que l'Antiostar ne peut pas pirater.
-> Libère les tribus Maccaspaces, retrouve les 8 fioles d'huile de neutrons, rallume la Ménorah… et pirate l'Antiostar.
+> Tu es un **cyborg** qui vivait tranquille dans la petite maison qu'il s'était construite sur **Kéla**, jusqu'au jour où l'armée de l'Antiostar l'a détruite.
+> Rejoins l'équipage du **Neutrondavid**, retrouve les 8 fioles d'huile de neutrons, rallume la Ménorah… et affronte l'Antiostar.
 
 ## ▶ Jouer
 
